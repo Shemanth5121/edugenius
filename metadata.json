@@ -1,0 +1,8 @@
+{
+  "name": "EduGenius AI",
+  "description": "AI-Assisted Learning Content & Assessment Generation Platform powered by Gemini. Transform textbooks, notes, and PDFs into structured study materials, Bloom-classified assessments, quality evaluations, and blind rating studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
